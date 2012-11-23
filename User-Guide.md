@@ -183,7 +183,7 @@ There are many ways to pick a unique identifier:
 
 Bestcase comes with a ring middleware generator `(identity-middleware-wrapper ...)` that can cover both cases and wraps the request in the appropriate `(with-identity...)` macro; see the `bestcase.util.ring` package.
 
-*Important:* _This middleware requires you to use ring's sessions middleware for cookies to be set correct.  See the [Examples Page](//github.com/jeandenis/bestcase/wiki/Examples) for more details._
+**Important:** This middleware requires you to use ring's sessions middleware for cookies to be set correct.  See the [Examples Page](//github.com/jeandenis/bestcase/wiki/Examples) for more details.
 
 If you want to carry over experiments from unregistered users to registered users, you'll need to provide you own id-fn.  Here's an example:
 
