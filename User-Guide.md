@@ -98,7 +98,7 @@ There are a couple of things to watch out for:
 * bestcase defaults to tracking a particular test participant only once, so if "alice" reloads the same page 500 times she will be counted as only 1 participant; and
 * the `(with-identity ...)` macro is used to set the identity of the user so that the same user is always shown the same A/B test alternative.
 
-_I am considering writing a "memoized" version of `alt` that would only evaluate the value of a particular alternative only once.  Email me if this is something you need._
+_I will consider writing a "memoized" version of `(alt ...)` that would only evaluate the value of a particular alternative only once, if I get enough requests.  Email me if this is something you need._
 
 ## Tracking Conversions
 
