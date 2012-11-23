@@ -222,7 +222,7 @@ The weights *do not* have to add up to 100.  They can add up to anything, it doe
 
 **Warning:** Adding weights to alternatives is every-so-slightly slower than the default evenly-weighed implementation.
 
-**Warning:** _Do not use zero (0) or negative weights._
+**Warning:** Do not use zero (0) or negative weights.
 
 ## Multiple Participation
 
@@ -273,7 +273,7 @@ To enable user-agent based bot detection, set `:simple-no-bots true` in the opti
 ((bcur/identity-middleware-wrapper default-identity-fn {:simple-no-bots true}) your-webapp)
 ```
 
-I am considering implementing [A/Bingo's approach to excluding bots](http://www.kalzumeus.com/2010/06/07/detecting-bots-in-javascrip/) if there is enough interest.
+I will consider implementing [A/Bingo's approach to excluding bots](http://www.kalzumeus.com/2010/06/07/detecting-bots-in-javascrip/) if there is enough interest.
 
 ## Testing Bestcase
 
