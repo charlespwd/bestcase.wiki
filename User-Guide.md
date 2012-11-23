@@ -55,7 +55,7 @@ Before running any tests, you need to tell bestcase which storage mechanism to u
                                                 (car/make-conn-spec))})
 ```
 
-_[Carmine](//github.com/ptaoussanis/carmine) is an great clojure client for Redis._
+[Carmine](//github.com/ptaoussanis/carmine) is a great clojure client for Redis.
 
 If you don't want a global store, but would rather establish the configuration dynamically (or if you want to use a different store for a subset of operations), you can use the `(with-bestcase-config config & body)` macro.
 
