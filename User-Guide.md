@@ -197,7 +197,9 @@ If you want to carry-over experiments from unregistered users to registered user
 
 (defn your-custom-identity-fn
   [request]
-  (let-if [user (get-user-from-request request)] (:bestcase-id user) (str (UUID/randomUUID))))
+  (let-if [user (get-user-from-request request)]
+    (:bestcase-id user)
+    (let-if [b-id (get-in request [:session :bestcase])] b-id (str (UUID/randomUUID)))))
 ```
 
 ## Adding Weights To Alternatives
