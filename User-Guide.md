@@ -72,7 +72,7 @@ The config map can take the following options:
 * `:store` as described above
 * `:throw-exceptions` true/false (defaults to false)
 
-`:throw-exceptions` defaults to false, meaning that most (but not all!) errors will result in the called function returning nil instead of throwing an exception.  That being said, if you want to be 100% sure that bestcase will not throw an exception, you should follow the usual jvm route of wrapping invocations in `(try ... (catch ...))`.
+`:throw-exceptions` defaults to false, meaning that most (but not all!) errors will result in the called function returning nil instead of throwing an exception.  That being said, if you want to be 100% sure that bestcase will not throw an exception on backend failure, you should follow the usual jvm route of wrapping invocations in `(try ... (catch ...))`.
 
 ## Running An A/B Test
 
