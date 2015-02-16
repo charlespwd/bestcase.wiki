@@ -51,7 +51,7 @@ Before running any tests, you need to tell bestcase which storage mechanism to u
 (bc/set-config! {:store (bcm/create-memory-store)})
 
 ;; redis store 
-(def conn-opts {:pool {} :spec {:uri "redis://..."}}) ;; see goo.gl/nwQ0A7 for details
+(def conn-opts {:pool {} :spec {:uri "redis://..."}}) ;; see goo.gl/nwQ0A7
 (bc/set-config! {:store (bcr/create-redis-store conn-opts)}) 
 ```
 
