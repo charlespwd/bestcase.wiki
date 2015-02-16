@@ -50,9 +50,9 @@ Before running any tests, you need to tell bestcase which storage mechanism to u
 ;; in-memory store
 (bc/set-config! {:store (bcm/create-memory-store)})
 
-;; redis store
-(bc/set-config! {:store (bcr/create-redis-store (car/make-conn-pool)
-                                                (car/make-conn-spec))})
+;; redis store 
+(def conn-opts {:pool {} :spec {:uri "redis://..."}}) ;; see goo.gl/nwQ0A7 for details
+(bc/set-config! {:store (bcr/create-redis-store conn-opts)}) 
 ```
 
 [Carmine](//github.com/ptaoussanis/carmine) is a great clojure client for Redis.
