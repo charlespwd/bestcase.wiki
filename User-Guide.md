@@ -1,6 +1,6 @@
 This guide explains the ins-and-outs of using bestcase to run A/B and multivariate tests.
 
-You should take a look at the [API Docs](http://jeandenis.github.com/bestcase/bestcase.core.html) and the [Examples Page](//github.com/jeandenis/bestcase/wiki/Examples), the latter one of which puts everything together in the context of a simple webapp with multi-page A/B tests.  Yum!
+You should take a look at the [API Docs](http://charlespwd.github.com/bestcase/bestcase.core.html) and the [Examples Page](//github.com/charlespwd/bestcase/wiki/Examples), the latter one of which puts everything together in the context of a simple webapp with multi-page A/B tests.  Yum!
 
 ### Table of Contents
 * Getting Started
@@ -26,7 +26,7 @@ You should take a look at the [API Docs](http://jeandenis.github.com/bestcase/be
 ### Add a leiningen dependency to your project.clj file
 
 ```clojure
-[bestcase "0.1.0"]
+[bestcase "0.2.0"]
 ```
 
 ### Specifying the store to use to keep track of tests
@@ -169,7 +169,7 @@ There are three ways to end tests:
 
 Today, bestcase only uses one statistical test to determine significance, the one-tail z-score test.
 
-To the extent you need and want more, you should be able to easily roll-your-own from the raw data of the `(results ...)` function.  Also, don't hesitate to contact jeandenis at gmail.com with requests for more features on the statistics / visualization front.  I'll do my best to FIFO your request into my work-stream.
+To the extent you need and want more, you should be able to easily roll-your-own from the raw data of the `(results ...)` function.  Also, don't hesitate to contact charles@cpclermont.com with requests for more features on the statistics / visualization front.  I'll do my best to FIFO your request into my work-stream.
 
 ## Keeping Track of Identity
 
@@ -182,7 +182,7 @@ There are many ways to pick a unique identifier:
 
 Bestcase comes with a ring middleware generator `(identity-middleware-wrapper ...)` that can cover both cases and wraps the request in the appropriate `(with-identity...)` macro; see the `bestcase.util.ring` package.
 
-**Important:** This middleware requires you to use ring's sessions middleware for cookies to be set correct.  See the [Examples Page](//github.com/jeandenis/bestcase/wiki/Examples) for more details.
+**Important:** This middleware requires you to use ring's sessions middleware for cookies to be set correct.  See the [Examples Page](//github.com/charlespwd/bestcase/wiki/Examples) for more details.
 
 If you want to carry-over experiments from unregistered users to registered users, you'll need to provide you own id-fn.  Here's an example:
 
