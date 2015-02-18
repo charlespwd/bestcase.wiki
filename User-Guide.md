@@ -44,8 +44,7 @@ Before running any tests, you need to tell bestcase which storage mechanism to u
 (ns your-app
   (:require [bestcase.core :as bc]
             [bestcase.store.redis :as bcr]
-            [bestcase.store.memory :as bcm]
-            [taoensso.carmine :as car]))
+            [bestcase.store.memory :as bcm]))
 
 ;; in-memory store
 (bc/set-config! {:store (bcm/create-memory-store)})
