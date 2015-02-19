@@ -26,7 +26,7 @@ You should take a look at the [API Docs](http://charlespwd.github.com/bestcase/b
 ### Add a leiningen dependency to your project.clj file
 
 ```clojure
-[bestcase "0.2.0"]
+[com.cpclermont/bestcase "0.2.0"]
 ```
 
 ### Specifying the store to use to keep track of tests
